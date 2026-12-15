@@ -90,7 +90,7 @@ class TicketCreationView(ui.View):
                 overwrites=overwrites)
 
             await channel.send(
-                f"Willkommen {interaction.user.mention}! Bitte beschreibe dein Problem bezüglich {ticket_type}.",
+                f"Willkommen {interaction.user.mention}! Bitte beschreibe dein Problem bezüglich {ticket_type}.||@Team ||",
                 view=TicketManagementView(self.bot))
 
             await interaction.response.send_message(f"Ticket erstellt: {channel.mention}", ephemeral=True)
